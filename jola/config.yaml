@@ -1,6 +1,6 @@
 model_config:
   pretrained_model_name_or_path: "meta-llama/Llama-3.1-8B-Instruct"
-  device: "cuda"
+  device: "gpu"
   cache_dir: ".cache"
   applied_module: 'attention'
   base_model_name: 'llama-3.1-8B_chat'
@@ -16,8 +16,9 @@ training_config:
   save_strategy: 'epoch'
   load_best_model_at_end: True
   save_total_limit: 1
-  report_to: "none"
-  logging_strategy: "epoch"
+  report_to: "clearml"
+  logging_strategy: "steps"
+  logging_steps: 5
   seed: 42
   do_train: True
   do_eval: True
@@ -25,7 +26,7 @@ training_config:
   output_dir: './outputs/llama8b-arc-c'
 
 data_config:
-  train_size: 200
+  train_size: 16
   task_name: "common_reason"
   data_path: "dataset/data_with_instruct/commonsense/ARC-c"
 

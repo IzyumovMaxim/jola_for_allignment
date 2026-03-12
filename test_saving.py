@@ -8,7 +8,7 @@ from clearml import Task
 def create_json_file(data, output_path):
     """Create JSON file from given data."""
     with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=4, ensure_ascii=False, kj)
+        json.dump(data, f, indent=4, ensure_ascii=False)
     print(f"[INFO] JSON file created successfully: {output_path}")
     return True
 

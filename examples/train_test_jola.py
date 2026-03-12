@@ -22,7 +22,8 @@ from jola import (
 # =========================
 task = Task.init(
     project_name="pershin_scaling_llm_alignment/JoLA_for_alignment",
-    task_name="jola_train_and_test"
+    task_name="jola_train_and_test",
+    output_uri="."
 )
 
 print("Cuda:", torch.cuda.is_available())
