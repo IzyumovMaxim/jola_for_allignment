@@ -26,7 +26,7 @@ training_config:
   output_dir: './outputs/llama8b-arc-c'
 
 data_config:
-  train_size: 16
+  train_size: 200
   task_name: "common_reason"
   data_path: "dataset/data_with_instruct/commonsense/ARC-c"
 
